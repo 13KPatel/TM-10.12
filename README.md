@@ -32,18 +32,6 @@ The forms are working copies. Check every figure, or ask an accountant, before c
 
 Users' saved records are not affected, because they live in each user's browser rather than in this file.
 
-## Testing
-
-The calculations are covered by automated tests (`tests-*.js`) and independent cross-checks written in Python (`reference_*.py` with `crosscheck*.js`). These are kept alongside the app rather than in this repository. To run them:
-
-    npm i jsdom@24
-    for f in tests-*.js; do node $f | tail -1; done
-    python3 reference_iht.py && node crosscheck.js
-
-Run them again with `TZ=Europe/London` in front of each command, to check dates in UK summer time.
-
-The methods, test cases and open questions are recorded in the doc "Trust Manager: tax calculation tests and methods".
-
 ## Disclaimer
 
 Trust Manager is not a regulated tax or legal adviser. Its figures are estimates to help trustees and their advisers, and should be checked before relying on them. Contains public sector information licensed under the Open Government Licence v3.0.
